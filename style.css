@@ -1,0 +1,307 @@
+    /* ===== Global Styles ===== */
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f5f5f5;
+        color: #333;
+    }
+
+    h1, h2, h3 {
+        margin: 0;
+    }
+
+    a {
+        color: #2e7d32;
+        text-decoration: none;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+
+    p {
+        margin-top: 15px;
+        font-size: 14px;
+    }
+
+    /* ===== Topbar & Banner ===== */
+    .topbar {
+        background-color: #2e7d32;
+        color: #fff;
+        text-align: center;
+        padding: 6px 0;
+        font-size: 14px;
+    }
+
+    .banner {
+        text-align: center;
+        padding: 20px 0;
+        background: #e8f5e9;
+    }
+    .banner h1 {
+        font-size: 36px;
+        color: #2e7d32;
+        margin: 0;
+    }
+
+    /* ===== Sidebar Navigation ===== */
+    nav {
+        background-color: #388e3c;
+        padding: 10px 0;
+        width: 220px;
+        min-height: 100vh;
+        position: fixed;
+        top: 0;
+        left: 0;
+        transition: transform 0.3s ease;
+        z-index: 999;
+    }
+
+    nav ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    nav li {
+        margin-bottom: 10px;
+    }
+
+    nav a {
+        color: #fff;
+        font-weight: bold;
+        display: block;
+        padding: 12px 24px;
+        border-radius: 6px;
+    }
+
+    nav a:hover,
+    nav a.active {
+        background-color: #2e7d32;
+    }
+
+    nav.hidden {
+        transform: translateX(-100%);
+    }
+
+    /* ===== Main Content ===== */
+    main {
+        margin-left: 240px;
+        transition: margin-left 0.3s ease;
+        padding: 20px;
+    }
+    main.full {
+        margin-left: 0;
+    }
+
+    /* ===== Toggle Button ===== */
+    .menu-toggle {
+        position: fixed;
+        top: 10px;
+        left: 10px;
+        background: #2e7d32;
+        color: white;
+        border: none;
+        font-size: 22px;
+        padding: 8px 12px;
+        cursor: pointer;
+        z-index: 1000;
+        border-radius: 6px;
+    }
+
+    /* ===== Product Section ===== */
+    .product-section {
+        text-align: center;
+    }
+    .product-section h2 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .product-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .product-card {
+        background-color: #fff;
+        width: 250px;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    .product-card img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .product-card h3 {
+        margin: 15px 0 10px;
+        color: #2e7d32;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+        background-color: #2e7d32;
+        color: #fff;
+        text-align: center;
+        padding: 15px 0;
+        margin-top: 40px;
+    }
+
+    /* ===== Forms (Login & Register) ===== */
+    .form-container {
+        background-color: #fff;
+        padding: 30px 40px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        text-align: center;
+        width: 100%;
+        max-width: 400px;
+        margin: 50px auto;
+    }
+
+    .form-container h2 {
+        color: #2e7d32;
+        margin-bottom: 20px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid #b2dfdb;
+        border-radius: 6px;
+        box-sizing: border-box;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        background-color: #2e7d32;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+        background-color: #1b5e20;
+    }
+
+    .error {
+        color: #b00020;
+        margin-bottom: 12px;
+    }
+
+    /* ===== Upload Section ===== */
+    .upload-section {
+        text-align: right;
+        margin: 20px 0;
+    }
+
+    .upload-btn {
+        display: inline-block;
+        padding: 10px 16px;
+        background: #2e7d32;
+        color: white;
+        font-weight: bold;
+        border-radius: 8px;
+        text-decoration: none;
+        transition: background 0.3s;
+    }
+
+    .upload-btn:hover {
+        background: #1b5e20;
+    }
+
+    /* ===== Upload Form ===== */
+    .upload-form-section {
+        max-width: 600px;
+        margin: 30px auto;
+        padding: 20px;
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .upload-form h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #2e7d32;
+    }
+
+    .upload-form label {
+        display: block;
+        font-weight: bold;
+        margin: 10px 0 5px;
+    }
+
+    .upload-form input,
+    .upload-form textarea,
+    .upload-form button {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+
+    .upload-form button.submit-btn {
+        background: #2e7d32;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    .upload-form button.submit-btn:hover {
+        background: #1b5e20;
+    }
+
+    nav {
+        background-color: #388e3c;
+        padding: 20px 0;
+        width: 220px;
+        min-height: 100vh;
+        position: fixed;
+        top: 0;
+        left: 0;
+        transition: transform 0.3s ease;
+        z-index: 999;
+    }
+
+    nav ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    nav li {
+        margin-bottom: 10px;
+    }
+
+    nav a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+        display: block;
+        padding: 12px 24px;
+        border-radius: 6px;
+    }
+
+    nav a:hover,
+    nav a.active {
+        background-color: rgb(146, 46, 176);
+        text-decoration: underline;
+    }
